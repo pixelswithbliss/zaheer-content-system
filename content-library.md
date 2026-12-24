@@ -11079,3 +11079,145 @@ What's one boring task you'd hand over to AI?
 NOT RECORDED
 
 ---
+
+# 2026-12-24
+
+## TOPIC 1 — ChatGPT Can Now Make Sound Effects and Background Music for Your Videos
+
+### What Happened
+On December 23, OpenAI started rolling out sound generation in ChatGPT and Codex. You describe a sound in words, and it can create sound effects, background ambience, instrumental music and spoken narration. It is for paid plans only, on web and desktop, and in ChatGPT you need to use Work with higher reasoning turned on.
+
+### Why It Matters
+Sound is a big part of why a video feels finished, and finding the right effect can take a long time. This gives creators another way to get a specific sound. It has limits: no songs or singing, no copying a specific artist's style, no voice cloning, and it can't clean up or edit audio you upload.
+
+### Why It Suits Me
+I make cinematic video and edit in DaVinci Resolve, so sound design is part of my work. I'm also learning AI tools.
+
+### Hook
+ChatGPT can now make the sound effects for your videos, but there's one thing it can't do.
+
+### Talking Points
+- Describe the sound you want, like quiet rain or a door creaking, and it creates it.
+- It's for paid plans, on web and desktop. It won't make songs with singing.
+- It can't fix your bad audio. You still need to record clean sound.
+
+### My Angle
+AI can fill in the background, but it can't replace the real sound of a real event. For client work, I'd use it for small layers and keep the real room, the real crowd and the real voices. Say clearly that I haven't tested it unless I have by then. OpenAI's help page doesn't cover commercial use, so check the terms before using it on paid work.
+
+### 30–60 Second Script
+ChatGPT can now make the sound effects for your videos, but there's one thing it can't do.
+
+OpenAI just started rolling this out. You type what you want to hear, like quiet rain, or a door creaking, and it makes the sound. It can do background music and narration too.
+
+It's only on the paid plans, and you need to be on the web or the desktop app. It won't make songs with singing, and it won't clone your voice.
+
+Now here's what it can't do. It can't fix your bad audio. You can't upload a noisy clip and ask it to clean it up.
+
+So for me, this is for the small stuff. A whoosh, some rain, a bit of atmosphere. But if I'm filming your event, I want the real crowd, the real laughs, the real speech. You can't type that into a box.
+
+So would you use AI sound in your videos, or does it have to be real?
+
+### Sources
+- OpenAI release notes, Dec 23, 2026 (official) — https://help.openai.com/en/articles/6825453-chatgpt-release-notes
+- OpenAI Help Center, Generating sound in ChatGPT and Codex (official) — https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex
+
+### Status
+NOT RECORDED
+
+---
+
+## TOPIC 2 — Greycard: A Free Lightroom Alternative Built Mostly by One Person
+
+### What Happened
+A free, open-source photo editor called Greycard released version 0.15.0 this week. It edits RAW files on Windows, Mac and Linux, with no subscription and no account. It is largely the work of one developer, Jess Olmstead, and the new version adds a film simulation tab and a new layout. The project says it can import a Lightroom Classic catalog, including your edits and ratings.
+
+### Why It Matters
+Monthly software costs are hard when you're starting out, so a serious free option is worth knowing about. But it is still an early test version. The project's own site says some things are missing and some are wrong.
+
+### Why It Suits Me
+I'm building Pixel With Bliss before it makes money, so every subscription counts. I already edit video in DaVinci Resolve, which has a free version.
+
+### Hook
+One person built a free alternative to Lightroom, and I think beginners should know about it.
+
+### Talking Points
+- It's free, open source, and works on Windows, Mac and Linux.
+- It says it can bring in your Lightroom Classic catalog without changing your RAW files.
+- It's still a test version, so don't use it for paid work yet.
+
+### My Angle
+Free tools are great for learning, but a client's photos are not the place to test software. Try it on copies of old photos first. Say clearly that I haven't tested it myself. Only download it from the official site, because copies of the project exist under other accounts.
+
+### 30–60 Second Script
+One person built a free alternative to Lightroom, and I think beginners should know about it.
+
+It's called Greycard. It edits RAW photos, it's free, and there's no subscription. It works on Windows, Mac and Linux. A new version came out this week, with film looks built in.
+
+And if you already use Lightroom Classic, they say you can bring in your catalog, with your edits and your ratings.
+
+But let me be honest. I haven't tested it yet, and it's still an early version. Their own website says some things are missing, and some things are wrong.
+
+So don't put a client's wedding in there. Make a copy of some old photos, play with it, and see if you like it.
+
+When you're starting out, every monthly payment hurts. So I like that people are building stuff like this.
+
+Would you leave Lightroom for something free? Or is it worth paying for?
+
+### Sources
+- Greycard official site — https://greycard.org/
+- Greycard releases on GitHub (official) — https://github.com/jessolmstead/greycard/releases
+- Digital Camera World, Dec 24, 2026 — https://www.digitalcameraworld.com/tech/software/could-this-free-software-finally-break-adobes-grip-on-photographers-meet-greycard
+
+### Status
+NOT RECORDED
+
+---
+
+## TOPIC 3 — Pocket Gimbal Cameras Are Up 150% While GoPro Drops 53%
+
+### What Happened
+On December 22, research firm IDC released its numbers for small handheld cameras for July to September 2026. Shipments of pocket gimbal cameras, like the DJI Osmo Pocket, grew more than 150% from a year earlier to over 3.6 million. GoPro's action camera shipments fell 53%. DJI now has about 73% of the whole handheld market.
+
+### Why It Matters
+More than half of these cameras are now the kind made for filming people, with smooth, stabilized video. That suggests where buyers are putting their money. It doesn't prove why they are buying, and IDC also points to GoPro selling in fewer places while a merger is pending.
+
+### Why It Suits Me
+I film events and talking-head videos, so I can speak to what a small camera is good for and where a bigger one still wins.
+
+### Hook
+GoPro's action camera shipments just dropped by more than half, and here's what people are buying instead.
+
+### Talking Points
+- Pocket gimbal cameras grew more than 150% in a year.
+- GoPro's action camera shipments fell 53% in the same period.
+- Buy for what you film: talking and events are different from surfing and biking.
+
+### My Angle
+Most people don't jump off mountains. They film themselves, their family and their business. Choose the camera that fits your real life. These are shipments, not a quality ranking, so don't say GoPro makes bad cameras.
+
+### 30–60 Second Script
+GoPro's action camera shipments just dropped by more than half, and here's what people are buying instead.
+
+New numbers came out this week from a research company called IDC. They looked at July to September. GoPro's action cameras were down fifty-three percent from last year.
+
+But those little pocket cameras with the gimbal built in, like the DJI Pocket? Up more than a hundred and fifty percent.
+
+Now, that doesn't mean GoPro makes bad cameras. They're also selling in fewer places right now.
+
+But I think it says something. Most of us are not jumping off a mountain. We're filming ourselves talking, our family, our business. And for that, you want smooth video and a camera that's easy to carry.
+
+So before you buy anything, ask yourself one question. What do I actually film every week? Buy for that.
+
+So what do you use? GoPro, a pocket camera, or just your phone?
+
+### Sources
+- RedShark News, Dec 24, 2026 — https://www.redsharknews.com/dji-action-360-gimbal-camera-market-share-q3-2026
+- DroneXL, Dec 24, 2026 — https://dronexl.co/2026/12/24/dji-73-percent-handheld-camera-market-idc-q3-2026/
+- Digital Camera World, Dec 23, 2026 — https://www.digitalcameraworld.com/cameras/360-cameras/insta360-camera-sales-jump-87-percent-to-570-000-as-gopro-sales-crash-another-53-percent
+
+Note: figures come from IDC as reported by these outlets; IDC's own release was not opened directly.
+
+### Status
+NOT RECORDED
+
+---

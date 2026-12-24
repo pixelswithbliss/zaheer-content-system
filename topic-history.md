@@ -5656,3 +5656,65 @@ Anthropic, Claude Sonnet 5.6, Claude Opus 5.6
 RECOMMENDED
 
 ---
+
+## 2026-12-24
+
+### Topic
+ChatGPT can now make sound effects and background music for your videos
+
+### Normalized Topic
+OpenAI adds sound generation to ChatGPT (Work) and Codex on Dec 23, 2026: text prompts create sound effects, ambience, instrumental music and synthetic speech. Paid plans only, web and desktop. No songs/singing, no voice cloning, no editing of uploaded audio.
+
+### Category
+AI
+
+### Key Entities
+OpenAI, ChatGPT, Codex
+
+### Date of News
+2026-12-23
+
+### Status
+RECOMMENDED
+
+---
+
+### Topic
+Greycard: a free, open-source Lightroom alternative built mostly by one person
+
+### Normalized Topic
+Greycard 0.15.0 release (Dec 22-23, 2026), a free GPL open-source RAW photo editor for Windows/Mac/Linux by solo developer Jess Olmstead. Adds film simulation tab, effects and new layout; imports Lightroom Classic catalogs. Still an early 0.x test build.
+
+### Category
+Photography
+
+### Key Entities
+Greycard, Jess Olmstead, RawTherapee, Adobe Lightroom
+
+### Date of News
+2026-12-22 (project site; GitHub shows Dec 23)
+
+### Status
+RECOMMENDED
+
+---
+
+### Topic
+Pocket gimbal cameras are up 150% while GoPro's action cameras drop 53%
+
+### Normalized Topic
+IDC Q3 2026 handheld smart camera data (released Dec 22, 2026): 6.73M units, up 55%; gimbal cameras up 150%+ to 3.6M; DJI 73% share; GoPro action camera shipments down 53%. New quarterly data, separate from the Oct 1 topic on 2025 IDC vs CIPA totals.
+
+### Category
+Camera Gear
+
+### Key Entities
+IDC, DJI, Insta360, GoPro
+
+### Date of News
+2026-12-22
+
+### Status
+RECOMMENDED
+
+---
