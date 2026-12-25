@@ -11221,3 +11221,104 @@ Note: figures come from IDC as reported by these outlets; IDC's own release was 
 NOT RECORDED
 
 ---
+
+# 2026-12-25
+
+## TOPIC 1 — A Dutch Court Just Banned Sales of Meta's Camera Glasses
+
+### What Happened
+On December 24, a court in Amsterdam ordered Meta to stop selling its camera glasses in the Netherlands, including the Ray-Ban and Oakley models. The court found it plausible that people are being recorded without noticing. Meta also can't use recordings of people living there to train its AI. This is an early ruling, not a full trial, and Meta says it will appeal.
+
+### Why It Matters
+Camera glasses are a popular way to film hands-free, point-of-view video. This ruling is about whether people around you can tell they're being filmed, which matters to anyone who shoots in public or at events.
+
+### Why It Suits Me
+I film events in Toronto, so consent and trust are part of the job. I can speak as the person holding the camera.
+
+### Hook
+A court just banned the sale of Meta's camera glasses, and as someone who films people, I get why.
+
+### Talking Points
+- The ban covers sales in the Netherlands only. It does not apply in Canada.
+- The court wasn't convinced the small recording light is clear enough for people nearby.
+- People who already own the glasses there can keep using them.
+
+### My Angle
+A big camera is honest. When I lift mine, everyone knows what I'm doing and can say no. Creators who use glasses should tell people first and not count on a tiny light. Be fair: the glasses also have good uses, such as helping people with low vision, and Meta disputes the ruling.
+
+### 30–60 Second Script
+A court just banned the sale of Meta's camera glasses, and as someone who films people, I get why.
+
+This happened in the Netherlands on December 24th. The judge said Meta has to stop selling them there, and that includes the Ray-Bans. The big problem? People can be recorded without noticing.
+
+Now, Meta doesn't agree, and they're going to appeal. And this is only the Netherlands. It's not a ban here in Canada.
+
+But think about it. When I show up with my camera, you see it. You can smile, you can walk away, you can tell me no.
+
+With glasses, there's a small light. That's it. Would you notice it at a party?
+
+I'm not against the glasses. They're great for hands-free video. But if you're going to film people, just tell them. It takes two seconds.
+
+So what do you think? Should camera glasses be banned, or do people just need better manners?
+
+### Sources
+- RTÉ, Dec 24, 2026 — https://www.rte.ie/news/2026/1224/1603985-meta-dutch-ban/
+- ABC News wire story — https://abcnews.com/International/wireStory/dutch-court-bans-sales-meta-glasses-netherlands-citing-139164747
+- TechCrunch, Dec 24, 2026 — https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/
+- Fstoppers, Dec 24, 2026 (details on the light and current owners) — https://fstoppers.com/legal/why-dutch-court-banned-sales-metas-camera-glasses-906164
+
+Note: the court's own press release could not be opened during this run, so the details come from the news reports above.
+
+### Status
+NOT RECORDED
+
+---
+
+## TOPIC 2 — A Sheriff's Office Posted an AI-Altered Suspect Photo, and the AI Made Up Details
+
+### What Happened
+On December 16, the Fresno County Sheriff's Office in California posted a photo of a woman suspected of stealing from a porch. Local station ABC30 reported on December 19 that the photo was likely enhanced with AI, and it carried a hidden watermark pointing to OpenAI tools. In the real video she grabs two cans of soda, but in the photo she's holding bags of chips. The photo was taken down after ABC30 shared what it found.
+
+### Why It Matters
+Many people now ask AI to "fix" or "sharpen" a blurry photo. The result can look better and still be wrong, because the AI may fill in details that were never there.
+
+### Why It Suits Me
+I edit photos and video, and I'm learning AI tools. I can explain the difference between improving a photo and inventing one.
+
+### Hook
+A sheriff's office posted a photo of a suspect, and part of it never happened.
+
+### Talking Points
+- The video shows soda cans. The AI photo shows bags of chips.
+- An expert said the AI likely added Nike logos to her shoes too.
+- Changing brightness works with what the camera captured. AI enhancing can make up what it didn't.
+
+### My Angle
+AI clean-up can be fine for a fun picture. It's risky for memories, news or proof. Always keep the original file. Don't accuse anyone: the sheriff's office says the homeowner supplied the photo and denied using AI, and experts saw no sign of bad intent. Don't show the woman's face in the video.
+
+### 30–60 Second Script
+A sheriff's office posted a photo of a suspect, and part of it never happened.
+
+This was in California. Someone was stealing from a porch, and the doorbell camera got it on video. Then the sheriff's office posted a photo that looked much clearer than the video.
+
+A local news station checked it, and it was likely enhanced with AI. In the real video, she's holding two cans of soda. In the photo? Bags of chips.
+
+Nobody seems to have done it on purpose. Experts think someone probably just wanted a clearer picture. And the photo was taken down.
+
+But this is what people miss. When you ask AI to fix a blurry photo, it doesn't find the missing details. It guesses. And sometimes it guesses wrong.
+
+So have fun with it. But if the photo really matters, keep the original.
+
+Have you ever used AI to fix an old photo? Did it still look like the same person?
+
+### Sources
+- ABC30 Fresno, Dec 19, 2026 (original report) — https://abc30.com/post/fresno-county-sheriffs-office-suspect-photo-was-altered-ai-experts-warn-legal-risks/20177265/
+- Yahoo News repost of a California Post story, updated Dec 19, 2026 — https://www.yahoo.com/news/us/articles/california-cops-caught-circulating-bogus-201901588.html
+- PetaPixel, Dec 23, 2026 (page could not be opened, seen in its feed only) — https://petapixel.com/2026/12/23/california-cops-share-ai-edited-photo-of-theft-suspect-with-fake-stolen-goods/
+
+Note: this story is about six days old, so say "this month", not "breaking". Most coverage traces back to ABC30's reporting.
+
+### Status
+NOT RECORDED
+
+---

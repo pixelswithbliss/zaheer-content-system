@@ -5718,3 +5718,45 @@ IDC, DJI, Insta360, GoPro
 RECOMMENDED
 
 ---
+
+## 2026-12-25
+
+### Topic
+A Dutch court just banned sales of Meta's camera glasses
+
+### Normalized Topic
+Amsterdam District Court preliminary ruling (Dec 24, 2026) orders Meta to stop selling its Meta, Ray-Ban and Oakley camera glasses in the Netherlands and restricts use of recordings of people there, including for AI training. Penalties from Jan 18, 2027; Meta will appeal. Materially new development after the Nov 2026 topic, which was only the Dutch privacy regulator's advice not to buy AI glasses.
+
+### Category
+Camera Gear
+
+### Key Entities
+Meta, Ray-Ban, Oakley, Amsterdam District Court, Offlimits
+
+### Date of News
+2026-12-24
+
+### Status
+RECOMMENDED
+
+---
+
+### Topic
+A sheriff's office posted an AI-altered suspect photo, and the AI made up details
+
+### Normalized Topic
+Fresno County Sheriff's Office (California) posted a still of a porch theft suspect that ABC30 found was likely AI-enhanced (invisible watermark pointing to OpenAI tools). Soda cans became bags of chips. Image removed. Angle: AI "enhancing" invents detail. Separate from the Quinnipiac fake gunman photo topic.
+
+### Category
+AI
+
+### Key Entities
+Fresno County Sheriff's Office, ABC30, OpenAI, Hany Farid
+
+### Date of News
+2026-12-19 (ABC30 report; photo posted Dec 16; photography press coverage Dec 23)
+
+### Status
+RECOMMENDED
+
+---
