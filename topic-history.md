@@ -5760,3 +5760,65 @@ Fresno County Sheriff's Office, ABC30, OpenAI, Hany Farid
 RECOMMENDED
 
 ---
+
+## 2026-12-26
+
+### Topic
+The US is banning Xtra cameras, which the FCC says are really DJI
+
+### Normalized Topic
+FCC public notice DA 26-1374 (released Dec 22, 2026) prohibits importing and marketing in the US of equipment from nine "DJI white-label" companies including Xtra (pocket gimbal, action and 360 cameras) and WaveGo, plus XAG drones. Takes effect 60 days after Federal Register publication. Existing owners can keep using their gear. US only.
+
+### Category
+Camera Gear
+
+### Key Entities
+FCC, Xtra Technology, DJI, WaveGo, Anzu Robotics, XAG
+
+### Date of News
+2026-12-22
+
+### Status
+RECOMMENDED
+
+---
+
+### Topic
+GoPro's founder could be out as CEO: the big vote is January 4
+
+### Normalized Topic
+GoPro shareholders vote Jan 4, 2027 on the merger with Starman Optical / Action Acquisition (signed Sept 1, 2026). Founder Nicholas Woodman is expected to resign as CEO and Charles Tebele to take over. Recent triggers: Nasdaq under-$1 notice (Dec 15) and a 56% stock jump on Dec 23 after YouTuber Togi said he owns about 1%. Separate from the Dec 24 IDC sales-data topic. The vote RESULT would be a new development.
+
+### Category
+Creator Business
+
+### Key Entities
+GoPro, Nicholas Woodman, Starman Optical, Action Acquisition, Charles Tebele, Togi (Shane Stoffer)
+
+### Date of News
+2026-12-23 to 2026-12-24 (stock jump and coverage; vote on 2027-01-04)
+
+### Status
+RECOMMENDED
+
+---
+
+### Topic
+Claude can now run real cinema cameras on a film set
+
+### Normalized Topic
+Osmo Film Set MCP, a free open-source tool by Osmo (San Francisco studio, no relation to DJI Osmo) and Will Hoppin, lets AI agents such as Claude check settings, change them and start/stop recording on networked cameras. Tested on ARRI AMIRA, RED KOMODO 6K and Sony FX3. Read-only by default; the AI can't see the picture. Separate from the DaVinci Resolve and Adobe MCP topics.
+
+### Category
+Automation
+
+### Key Entities
+Osmo (osmo.inc), Will Hoppin, Claude, MCP, ARRI, RED, Sony
+
+### Date of News
+2026-12-21 (Newsshooter coverage; CineD coverage around Dec 25)
+
+### Status
+RECOMMENDED
+
+---

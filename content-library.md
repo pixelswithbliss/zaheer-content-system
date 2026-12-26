@@ -11322,3 +11322,154 @@ Note: this story is about six days old, so say "this month", not "breaking". Mos
 NOT RECORDED
 
 ---
+
+# 2026-12-26
+
+## TOPIC 1 — The US Is Banning Xtra Cameras, Which the FCC Says Are Really DJI
+
+### What Happened
+On December 22, the US regulator (the FCC) said Xtra cameras can no longer be imported or sold in the United States. It says Xtra and eight other companies are selling rebranded DJI products. The ban starts 60 days after the notice is published in the US Federal Register. People who already own one can keep using it.
+
+### Why It Matters
+Small pocket and action cameras are popular with creators, and Xtra was one way to get DJI-style cameras in the US. When a brand gets banned, parts and support can get harder to find, even if your camera still works.
+
+### Why It Suits Me
+I film video and I'm in Toronto, so I can explain what this means on the Canadian side. This is a US rule, not a Canadian one.
+
+### Hook
+The US just banned a camera brand because they say it's secretly DJI.
+
+### Talking Points
+- The FCC says test photos of Xtra cameras showed nameplates with DJI model names.
+- If you already own one, you can still use it.
+- It's a US rule. It doesn't ban these cameras in Canada.
+
+### My Angle
+Before you buy a camera from a brand you've never heard of, check who makes it and who will fix it. The FCC relied on an earlier national security finding and did not do a new risk check itself, so don't say the cameras were proven to be spying. Say "the FCC says", because CineD found no confirmation of the link from DJI or Xtra.
+
+### 30–60 Second Script
+The US just banned a camera brand because they say it's secretly DJI.
+
+The brand is called Xtra. They sell small pocket cameras and action cameras, and a lot of people noticed they look very close to DJI's.
+
+So this week, the US regulator said stores there have to stop selling them. It doesn't start today. There's about a two-month countdown once the notice is officially published. And if you already own one, you can keep using it.
+
+Now, I'm in Toronto. This is a US rule, so it doesn't ban them here in Canada.
+
+But here's what I'd take from it. When you buy a camera, you're not just buying the camera. You're buying the updates, the parts, and someone to call when it breaks.
+
+So if you find a brand you've never heard of at a great price, look up who's really behind it first.
+
+Would you still buy one, or is that too risky for you?
+
+### Sources
+- FCC public notice DA 26-1374, Dec 22, 2026 (official) — https://docs.fcc.gov/public/attachments/DA-26-1374A1.pdf
+- Engadget, Dec 24, 2026 — https://www.engadget.com/2356219/fcc-bans-imports-and-sales-of-rebranded-dji-drones-and-cameras/
+- CineD, about Dec 25, 2026 — https://www.cined.com/fcc-bans-import-sale-xtra-cameras-wavego-drones/
+
+Note: if you record this after Dec 27, say "in December" instead of "this week".
+
+### Status
+NOT RECORDED
+
+---
+
+## TOPIC 2 — GoPro's Founder Could Be Out as CEO: the Big Vote Is January 4
+
+### What Happened
+GoPro shareholders vote on January 4 on a merger that would give a new owner about 90% of the company. Founder Nicholas Woodman is expected to step down as CEO if it closes. On December 23 the stock jumped about 56% after a YouTuber called Togi said he owns around 1% of GoPro. His stake has not been independently verified.
+
+### Why It Matters
+GoPro helped make action cameras popular, and many creators own one. The company has warned there is serious doubt it can keep going, so this vote could shape what happens to its cameras.
+
+### Why It Suits Me
+I film video and I'm building a small business. I can talk about what happens when a famous camera brand struggles, without giving money advice.
+
+### Hook
+The man who started GoPro may be about to leave it.
+
+### Talking Points
+- The vote is January 4. If the deal closes, the founder is expected to step down as CEO.
+- GoPro was warned on December 15 because its stock had stayed under one dollar.
+- A YouTuber says he bought about 1% of the company, and the price jumped.
+
+### My Angle
+Being famous doesn't keep a business safe. For a small business like mine, the lesson is to keep listening to what people need now. Don't tell anyone to buy or sell the stock, and don't say GoPro is bankrupt. It isn't.
+
+### 30–60 Second Script
+The man who started GoPro may be about to leave it.
+
+On January 4th, GoPro's shareholders vote on a deal. If it goes through, a new owner gets about ninety percent of the company, and the founder is expected to step down as CEO.
+
+And it's been a rough time. GoPro has told investors there's serious doubt it can keep going. The stock was sitting under one dollar.
+
+Then this week it got strange. A YouTuber said he owns about one percent of GoPro, and the stock jumped more than fifty percent in one day.
+
+I'm not telling you to buy it. I'm a camera guy, not a money guy.
+
+But think about it. For years, people didn't say "action camera." They said "GoPro." And even that name wasn't enough to keep them safe.
+
+I'm building a small business myself, so that one stays with me. People knowing your name is great. But you still have to make what they need today.
+
+Do you still use a GoPro, or is it sitting in a drawer?
+
+### Sources
+- GoPro merger proxy, SEC filing (official: vote date, deal terms, CEO change, going-concern doubt) — https://www.sec.gov/Archives/edgar/data/0001500435/000162828026077117/a2026definitiveproxystatem.htm
+- Digital Camera World, Dec 24, 2026 — https://www.digitalcameraworld.com/cameras/action-cameras/gopro-is-at-risk-of-bankruptcy-and-stock-market-delisting-if-a-merger-doesnt-go-through-in-january
+- EBC Financial Group, Dec 24, 2026 (stock jump, Togi, Nasdaq notice date) — https://www.ebc.com/forex/gopro-stock-surges-togi-stake-merger-vote
+
+Note: the deal itself was signed September 1, so don't call the merger new. The new parts are the coming vote and this week's stock jump. Record before January 4.
+
+### Status
+NOT RECORDED
+
+---
+
+## TOPIC 3 — Claude Can Now Run Real Cinema Cameras on a Film Set
+
+### What Happened
+A San Francisco video studio called Osmo released a free tool that connects AI assistants like Claude to professional cameras. The AI can check that settings match, change them, and start or stop recording on several cameras at once. It has been tested on an ARRI AMIRA, a RED KOMODO and a Sony FX3. Newsshooter covered it on December 21.
+
+### Why It Matters
+Wrong settings on one camera can ruin a multi-camera shoot. This shows AI helping with the boring checks on set, not only making pictures or editing.
+
+### Why It Suits Me
+I film events and I'm learning AI automation. This topic is exactly where those two meet.
+
+### Hook
+AI can now press record on a real movie camera.
+
+### Talking Points
+- It can check every camera and warn you if one has different settings.
+- By default it can only look. A person has to give it permission to change anything.
+- It can't see the picture, so it can't frame a shot or tell if your subject is in focus.
+
+### My Angle
+This is the kind of AI I like: it does the checklist and I do the creative part. Be honest that I haven't tried it, that it's early software, and that its makers say someone who knows the camera should be in the room.
+
+### 30–60 Second Script
+AI can now press record on a real movie camera.
+
+A small video studio made a free tool that connects an AI like Claude to professional cameras. They've tested it on ARRI, RED and Sony.
+
+So say you have three cameras on a shoot. The AI can check all of them and tell you, "hey, this one has different settings." And if you allow it, it can start all of them at the same time.
+
+But here's the funny part. It can't see the picture. It doesn't know if the shot is beautiful. It doesn't know if someone just closed their eyes.
+
+And I like that. If you've ever filmed an event, you know the scary part is getting home and finding out one camera was set wrong. Let the AI check that stuff.
+
+I haven't tried it yet, and it's still very early. I wouldn't trust it at someone's wedding.
+
+But would you let AI press record for you?
+
+### Sources
+- Project page on GitHub (official) — https://github.com/osmo-media/osmo-film-set-mcp
+- Newsshooter, Dec 21, 2026 — https://www.newsshooter.com/2026/12/21/osmo-film-set-mcp/
+- CineD, about Dec 25, 2026 — https://www.cined.com/osmo-film-set-mcp-ai-agents-control-arri-red-sony-cameras/
+
+Note: this Osmo has no connection to DJI's Osmo cameras.
+
+### Status
+NOT RECORDED
+
+---
