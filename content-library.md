@@ -11473,3 +11473,154 @@ Note: this Osmo has no connection to DJI's Osmo cameras.
 NOT RECORDED
 
 ---
+
+# 2026-12-27
+
+## TOPIC 1 — AI Spotted a Likely Nuclear Blast Hiding in a 1968 Apollo 8 Photo
+
+### What Happened
+A researcher at Anthropic asked its AI, Claude, to find photos of nuclear tests taken from space. It pointed to a picture of Earth from NASA's Apollo 8 mission, with a small bright dot over western China. China tested a hydrogen bomb there that same day: December 27, 1968, exactly 58 years ago today. Outside experts say the timing and direction fit, but it's still "likely", not proven.
+
+### Why It Matters
+The photo was public for decades and, according to the researcher, nobody had publicly noticed. It shows AI being used to look closely at a real photo instead of making a fake one. It's also a good reason to keep your originals and your dates.
+
+### Why It Suits Me
+It's a photography story and an AI story in one. I shoot events, so I know how much can hide in the background of a frame.
+
+### Hook
+This NASA photo may have been hiding a nuclear explosion for 58 years.
+
+### Talking Points
+- The dot is bright in the first frame, then fades over the next two.
+- One expert estimates the first photo was taken about nine seconds after the blast, give or take 90 seconds.
+- It isn't confirmed. The work hasn't been peer reviewed, and some people question the size of the glow.
+
+### My Angle
+We mostly talk about AI making fake photos. Here it helped people see something in a real one. The lesson for photographers: don't delete your originals, because you don't always know what you caught.
+
+### 30–60 Second Script
+This NASA photo may have been hiding a nuclear explosion for 58 years.
+
+It's from Apollo 8, December 27th, 1968. The astronauts are on their way home from the moon, and they take a picture of Earth. And there's this tiny bright dot over China.
+
+This month, a researcher at Anthropic asked their AI, Claude, to find photos of nuclear tests from space. And it pointed to that dot.
+
+It turns out China tested a hydrogen bomb that same day, in that same area. In the next two photos, the dot fades away.
+
+Now, it's not proven. Experts say it's likely, but some people still have questions.
+
+But as a photographer, I love this. Everybody talks about AI making fake photos. This time it helped us look closer at a real one.
+
+So keep your originals. You might not know what you captured.
+
+What's the craziest thing you ever found in the background of a photo?
+
+### Sources
+- NASA photo, frame AS08-16-2650 (official; use this for the visual) — https://eol.jsc.nasa.gov/SearchPhotos/photo.pl?mission=AS08&roll=16&frame=2650
+- The Next Web, Dec 25, 2026 — https://thenextweb.com/news/apollo-8-photo-chinese-nuclear-test-1968-claude-opus
+- Fstoppers, Dec 24, 2026 — https://fstoppers.com/historical/flash-1968-apollo-8-photo-appears-be-chinese-hydrogen-bomb-test-906175
+- Ankit Panda's timing analysis, Dec 23, 2026 — https://panda.substack.com/p/verifying-if-apollo-8s-crew-saw-chinas
+
+Note: always say "may" or "likely". The finder works for Anthropic, the company that makes Claude, so say that on camera. The New York Times also covered it on Dec 24, but this run did not open that article.
+
+### Status
+NOT RECORDED
+
+---
+
+## TOPIC 2 — More Brand Deals, Half the Money: Why Influencers Are Struggling
+
+### What Happened
+The Cut published a feature this week about influencers whose income is falling, and TechCrunch covered it on December 26. Budgets for influencer marketing are reportedly growing, but more of that money is going to platforms like Meta and TikTok. Creators with 100,000 to 500,000 followers are said to be squeezed the most. One beauty creator got about twice as many deals as in 2023 but earns about half as much.
+
+### Why It Matters
+A big following doesn't guarantee a good income. If you're building a creative business, brand deals alone are a shaky plan.
+
+### Why It Suits Me
+I'm building Pixel With Bliss while working full time, and I'm looking for my first clients. I can talk honestly about choosing clients over followers.
+
+### Hook
+Twice as many brand deals, half the money.
+
+### Talking Points
+- Brands are spending more, but a bigger share goes to the platforms.
+- Hotels offered one travel creator two free nights for six Reels, 50 raw clips and a ten-slide carousel, with no pay.
+- Very big names and very small creators still get deals. The middle is hurting.
+
+### My Angle
+Followers aren't a business. A local client who needs photos of their event has a clear job and a clear price. I'm still at the start, so I'm sharing the path I picked, not claiming I've made it.
+
+### 30–60 Second Script
+Twice as many brand deals, half the money.
+
+That's a real beauty influencer in a new story from The Cut. Compared to 2023, that's double the deals and about half the income.
+
+And there's a travel creator in there too. Hotels offered two free nights. In return they wanted six Reels, fifty raw clips and a ten-slide carousel. No pay.
+
+Brands are still spending. But more of that money is going to the platforms, like Meta and TikTok.
+
+This is why I'm not chasing followers as my business plan. I have a full-time job, and I'm building my photo and video business on the side. What I want is clients. Somebody has an event, they need it filmed, we agree on a price. Simple.
+
+I'm still at the beginning, so I'm not saying I figured it out.
+
+But what would you pick: a hundred thousand followers, or five good clients?
+
+### Sources
+- TechCrunch, Dec 26, 2026 — https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/
+- The Cut, original feature — https://www.thecut.com/article/confessions-broke-influencer-class.html
+- EMARKETER (background: US spending on boosting creator posts is forecast to pass sponsored content pay in 2028) — https://www.emarketer.com/content/brands-about-spend-more-boosting-creator-content-than-creators-earn-making
+
+Note: this run could not open The Cut's article, so its details come from TechCrunch's summary. The income stories are five personal accounts, not a survey.
+
+### Status
+NOT RECORDED
+
+---
+
+## TOPIC 3 — YouTube Collabs Will Show on Your Channel by Default in January
+
+### What Happened
+YouTube announced on December 21 that collab videos will soon appear on every collaborator's channel by default. Starting in January 2027, they'll sit in your Videos, Shorts and Live tabs next to your own uploads, even if someone else posted them. That includes older collabs you already accepted. You can turn it off in YouTube Studio now.
+
+### Why It Matters
+A small creator can get their work seen on a bigger channel's page, and the other way around. But if you don't check the setting, old collabs could suddenly appear on your page.
+
+### Why It Suits Me
+I film events and work with other people. A collab credit could put my work on the channel of the business or artist I filmed.
+
+### Hook
+In January, videos you didn't upload could show up on your YouTube channel.
+
+### Talking Points
+- It only applies to collabs you accepted, and it includes old ones.
+- You can invite up to 10 collaborators on one video.
+- The channel that uploaded the video keeps the ad money and the public views.
+
+### My Angle
+For small videographers this is mostly good news. If you film someone who has a channel, ask for a collab credit. Just know it brings visibility, not money.
+
+### 30–60 Second Script
+In January, videos you didn't upload could show up on your YouTube channel.
+
+Don't panic. It's only collabs. If somebody invites you to collab on a video and you accept, that video will now sit on your channel page, right next to your own videos. Old collabs too.
+
+If you don't want that, open YouTube Studio on your computer. Go to Customization, then Profile, then Collaborations, and turn it off.
+
+But if you're a small creator, I'd think about leaving it on. Say you film an event for an artist, and they have a channel. Ask them for the collab. Now your name is on that video, and it's on your page and on theirs.
+
+One thing to know: whoever uploads it keeps the ad money. So you're getting seen, you're not getting paid.
+
+Would you leave it on or turn it off?
+
+### Sources
+- YouTube Help (official) — https://support.google.com/youtube/answer/16554898
+- YouTube Community post (official) — https://support.google.com/youtube/thread/482284940
+- PPC Land, Dec 21, 2026 — https://ppc.land/old-youtube-collabs-will-resurface-on-partners-channel-pages-in-january/
+- Dexerto, Dec 24, 2026 — https://www.dexerto.com/youtube/youtube-is-changing-how-creator-collaborations-appear-on-channels-3439204/
+
+Note: announced six days ago, so say "starting in January", not "breaking". YouTube hasn't given an exact January date.
+
+### Status
+NOT RECORDED
+
+---

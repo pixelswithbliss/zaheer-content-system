@@ -5822,3 +5822,65 @@ Osmo (osmo.inc), Will Hoppin, Claude, MCP, ARRI, RED, Sony
 RECOMMENDED
 
 ---
+
+## 2026-12-27
+
+### Topic
+AI spotted a likely nuclear blast hiding in a 1968 Apollo 8 photo
+
+### Normalized Topic
+Anthropic researcher Nitarshan Rajkumar asked Claude Opus 5.6 for space photos of nuclear tests (posted Dec 22, 2026). It pointed to NASA Apollo 8 frame AS08-16-2650, which likely shows the flash of China's Dec 27, 1968 hydrogen bomb test at Lop Nur. Outside experts say it fits, but it is not peer reviewed. A confirmation or debunking would be a new development.
+
+### Category
+Photography
+
+### Key Entities
+NASA, Apollo 8, William Anders, Claude, Anthropic, Nitarshan Rajkumar, Jeffrey Lewis, Ankit Panda, Andy Saunders
+
+### Date of News
+2026-12-22 (post); 2026-12-24 to 2026-12-27 (press coverage)
+
+### Status
+RECOMMENDED
+
+---
+
+### Topic
+More brand deals, half the money: why influencers are struggling
+
+### Normalized Topic
+The Cut feature (week of Dec 21, 2026), reported by TechCrunch on Dec 26: many influencers earn less even as influencer marketing budgets reportedly grow, with a growing share going to platforms such as Meta and TikTok. Creators with 100K-500K followers are squeezed most. Examples: a beauty creator with about twice the deals but half the income of 2023; hotels asking a travel creator for a large content package in exchange for two free nights.
+
+### Category
+Creator Business
+
+### Key Entities
+The Cut, TechCrunch, NeoReach, Nicole Jones, Meta, TikTok, EMARKETER
+
+### Date of News
+2026-12-26 (TechCrunch); The Cut feature earlier the same week
+
+### Status
+RECOMMENDED
+
+---
+
+### Topic
+YouTube collabs will show on your channel by default in January
+
+### Normalized Topic
+YouTube announced (Dec 21, 2026) that from January 2027, collaboration videos a creator has accepted, including past ones, appear by default in that creator's Videos, Shorts and Live tabs. Opt-out is in YouTube Studio. Up to 10 collaborators; revenue stays with the uploading channel. Same post announced video channel banners.
+
+### Category
+Social Media
+
+### Key Entities
+YouTube, YouTube Studio, Collaborations, Rene Ritchie
+
+### Date of News
+2026-12-21 (announcement); takes effect January 2027
+
+### Status
+RECOMMENDED
+
+---
