@@ -5884,3 +5884,65 @@ YouTube, YouTube Studio, Collaborations, Rene Ritchie
 RECOMMENDED
 
 ---
+
+## 2026-12-28
+
+### Topic
+Over half of young Americans say they won't touch AI content
+
+### Normalized Topic
+Bain & Company report (Dec 21, 2026; survey June 2026, 1,000 US and 1,000 UK consumers): US 18-24s who would not engage with AI-generated content at all rose from 43% to 53% in a year; US and UK combined rose from 27% to 35%. People mind AI less in research than in core creative work.
+
+### Category
+AI
+
+### Key Entities
+Bain & Company, Gen Z, AI-generated content
+
+### Date of News
+2026-12-21 (report); PetaPixel coverage 2026-12-28
+
+### Status
+RECOMMENDED
+
+---
+
+### Topic
+Sellers used his photos on Amazon. He sued Amazon and lost.
+
+### Normalized Topic
+Rosen v. Amazon.com (C.D. Cal., No. 2:24-cv-00771): on Dec 21, 2026 the court granted Amazon summary judgment on all of photographer Barry Rosen's copyright claims over third-party sellers using his photos in listings, applying the Supreme Court's March 2026 Cox v. Sony decision.
+
+### Category
+Photography
+
+### Key Entities
+Barry Rosen, Amazon, Cox v. Sony, US copyright law
+
+### Date of News
+2026-12-21 (ruling); PetaPixel coverage 2026-12-27
+
+### Status
+RECOMMENDED
+
+---
+
+### Topic
+Netflix quietly changed the movie shot everyone called AI
+
+### Normalized Topic
+The Netflix version (Dec 23, 2026) of David Fincher's "The Further Mis-Adventures of Cliff Booth" removes the two backward-sitting men from the mocked wagon shot, leaving an empty wagon. Netflix and Fincher have not explained it, and AI use in the shot is unconfirmed. Materially new development after the Nov 23 topic on the AI backlash.
+
+### Category
+AI
+
+### Key Entities
+Netflix, David Fincher, The Further Mis-Adventures of Cliff Booth, Corridor Crew, What's on Netflix
+
+### Date of News
+2026-12-23 (change reported); PetaPixel coverage 2026-12-27
+
+### Status
+RECOMMENDED
+
+---

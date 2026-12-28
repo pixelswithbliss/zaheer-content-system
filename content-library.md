@@ -11624,3 +11624,154 @@ Note: announced six days ago, so say "starting in January", not "breaking". YouT
 NOT RECORDED
 
 ---
+
+# 2026-12-28
+
+## TOPIC 1 — Over Half of Young Americans Say They Won't Touch AI Content
+
+### What Happened
+Bain & Company published a report on December 21 about how people feel about AI-made content. In the US, 53% of 18 to 24-year-olds said they would not engage with AI-generated content at all. A year earlier it was 43%. PetaPixel covered it for photographers today, December 28.
+
+### Why It Matters
+A lot of people assume young audiences are the most open to AI content. This survey says many of them don't want it. Real photos, real faces and real events could be a selling point.
+
+### Why It Suits Me
+I film real events and real people, and I'm also learning AI automation. I can talk about where AI helps and where it doesn't belong.
+
+### Hook
+More than half of young Americans say they won't touch AI content.
+
+### Talking Points
+- US 18 to 24-year-olds who would refuse AI-generated content went from 43% to 53% in a year.
+- People mind AI less in research and fact-checking (under 30% are put off) than in the main creative work (about half in the US).
+- Bain's advice to media companies is to be open about how they use AI, because people punish feeling tricked.
+
+### My Angle
+I'm not against AI. I'd use it for the boring work behind the business, like emails, planning and organizing. But if somebody hires me to film their event, they should get what really happened.
+
+### 30–60 Second Script
+More than half of young Americans say they won't touch AI content.
+
+This is from a new Bain report. They asked people about AI-generated content, and 53 percent of Americans aged 18 to 24 said they wouldn't engage with it at all. The year before, it was 43.
+
+I thought young people would be the ones who love it.
+
+But look at the details. People don't mind AI as much when it's used for research. It's when AI does the creative part that they switch off.
+
+And that makes sense to me. I'm learning AI right now, and I like it for the boring stuff. Emails, planning, keeping things organized.
+
+But if you hire me to film your event, you want your people. Your mom laughing. Your friend's terrible dancing. You don't want a computer's version of that.
+
+So be honest: if you find out a video is AI, do you keep watching or do you scroll?
+
+### Sources
+- Bain & Company (official report), Dec 21, 2026 — https://www.bain.com/insights/you-can-trust-us-established-medias-edge-in-the-ai-age/
+- PetaPixel, Dec 28, 2026 — https://petapixel.com/2026/12/28/younger-people-are-increasingly-rejecting-ai-generated-content/
+- The Hollywood Reporter — https://www.hollywoodreporter.com/business/business-news/ai-slop-gen-z-backlash-artificial-intelligence-content-bain-1236782014/
+
+Note: the report is a week old, so say "a new report", not "today". The survey was done in June 2026 with 1,000 people in the US and 1,000 in the UK. The 53% is only the US 18 to 24 group, not Canada. It measures what people say, not what they actually watch. The numbers were checked on Bain's page; the PetaPixel and Hollywood Reporter articles would not open in this run.
+
+### Status
+NOT RECORDED
+
+---
+
+## TOPIC 2 — Sellers Used His Photos on Amazon. He Sued Amazon and Lost.
+
+### What Happened
+Photographer Barry Rosen sued Amazon because third-party sellers used his photos in their listings without permission. On December 21, a federal court in California ruled for Amazon on all of his copyright claims. The court said the sellers uploaded the photos, not Amazon, and that he didn't show Amazon meant for its marketplace to be used for infringement. PetaPixel reported it on December 27.
+
+### Why It Matters
+If someone steals your photo and posts it on a big platform, suing the platform can be very hard in the US. The judge relied on a Supreme Court decision from March 2026, Cox v. Sony, which narrowed when a service is responsible for what its users do.
+
+### Why It Suits Me
+I post my own photography online to get clients. Anybody can download it and use it, so this is my problem too.
+
+### Hook
+Sellers used his photos on Amazon without asking. He sued Amazon, and he lost.
+
+### Talking Points
+- The court said the sellers uploaded the photos, so Amazon wasn't the one copying them.
+- Knowing that some users break the rules isn't enough on its own. He had to show Amazon intended it.
+- The ruling is about Amazon's responsibility. It doesn't say the sellers were allowed to use the photos.
+
+### My Angle
+I get the logic, but it feels unfair to the small guy. The practical lesson is to protect yourself early: keep your original files, take screenshots with the date and link, and report the listing.
+
+### 30–60 Second Script
+Sellers used his photos on Amazon without asking. He sued Amazon, and he lost.
+
+The photographer is Barry Rosen. He said other sellers were putting his pictures in their listings. So he went after Amazon.
+
+Last week a court in California said no. The sellers uploaded the photos, not Amazon. And he couldn't show that Amazon wanted its site to be used for stealing pictures.
+
+Now, that doesn't mean the sellers were allowed to do it. It means Amazon isn't the one paying for it.
+
+And I post my photos online too. That's how people find me. So here's what I'd do. Keep your original files. If you find your photo somewhere, screenshot it with the link and the date. Then report it.
+
+I'm not a lawyer, so if it's serious, talk to one.
+
+But tell me, should Amazon be responsible for this, or only the seller?
+
+### Sources
+- Klarquist (the law firm that represented Amazon), Dec 22, 2026 — https://klarquist.com/blog/case-highlights/klarquist-secures-summary-judgment-victory-for-amazon-in-copyright-infringement-case/
+- PetaPixel, Dec 27, 2026 — https://petapixel.com/2026/12/27/photographer-loses-lawsuit-against-amazon-over-sellers-using-his-photos-without-permission/
+- eLawCareers, Dec 26, 2026 — https://www.elawcareers.com/blog/amazon-defeats-photographer-s-copyright-lawsuit
+- Cooley (background on Cox v. Sony), Mar 26, 2026 — https://cooley.com/news/insight/2026/2026-03-26-supreme-court-confirms-limits-on-contributory-liability-for-copyright-infringement
+
+Note: the most detailed source is Amazon's own law firm, so it tells the winning side. This run could not open the PetaPixel article or the court ruling itself. No information was found on an appeal. This is US law, and Canada's rules are different.
+
+### Status
+NOT RECORDED
+
+---
+
+## TOPIC 3 — Netflix Quietly Changed the Movie Shot Everyone Called AI
+
+### What Happened
+David Fincher's film "The Further Mis-Adventures of Cliff Booth" was mocked in November over a shot of two men sitting backwards on a moving horse wagon. Many viewers said it looked AI-generated. The film arrived on Netflix on December 23, and What's on Netflix noticed that the two men are gone. Now the wagon is just empty. Netflix and Fincher haven't explained the change.
+
+### Why It Matters
+Viewers now look for AI mistakes, even in big movies by famous directors. And a film can be changed after people have already seen it in theaters.
+
+### Why It Suits Me
+I make cinematic videos and edit in DaVinci Resolve. I can talk about this as someone who looks at shots and effects closely.
+
+### Hook
+Netflix quietly changed a movie shot that everybody was making fun of.
+
+### Talking Points
+- In theaters, two men sat backwards on the wagon. On Netflix, the wagon is empty.
+- Nobody has confirmed the shot was AI. The VFX team Corridor Crew thinks it was several real stunt takes blended together.
+- Fincher had said some shots weren't fully working and would be finished by the time the film hit streaming.
+
+### My Angle
+Even if it wasn't AI, people believed it was, and that hurt the movie. If a shot looks wrong, the audience won't care which tool you used. Fix it before you post it.
+
+### 30–60 Second Script
+Netflix quietly changed a movie shot that everybody was making fun of.
+
+It's the new David Fincher film, the Cliff Booth one with Brad Pitt. In theaters, there was a shot of two guys on a horse wagon, and they're sitting backwards. The internet saw it and said, that's AI.
+
+Now it's on Netflix, and the two guys are gone. It's just an empty wagon.
+
+Netflix hasn't said why. And nobody has confirmed it was AI. Some effects artists think it was real stunt footage blended together.
+
+But that's what I find interesting. It almost doesn't matter. People thought it was AI, and that's all anybody talked about.
+
+I edit my own videos, and I take that as a lesson. If something looks off to you in the edit, somebody else will see it too. Fix it, or cut it.
+
+Do you think they should change a movie after it's already been in theaters?
+
+### Sources
+- What's on Netflix (original report), Dec 23, 2026 — https://www.whats-on-netflix.com/news/the-further-mis-adventures-of-cliff-booth-ai-shot-edited/
+- Futurism, Dec 25, 2026 — https://futurism.com/future-society/netflix-cleans-mocked-ai-scence-david-fincher
+- Digital Trends, Dec 25, 2026 — https://www.digitaltrends.com/computing/netflix-removed-ai-glitches-in-david-fincher-movie/
+- PetaPixel, Dec 27, 2026 — https://petapixel.com/2026/12/27/netflix-cuts-widely-ridiculed-ai-scene-from-new-david-fincher-film/
+
+Note: this is a follow-up to the November 23 topic about the AI backlash. The new part is the changed shot on Netflix. Don't say the shot "was AI" or that Netflix "admitted" anything. If you can, watch the scene on Netflix before recording.
+
+### Status
+NOT RECORDED
+
+---
