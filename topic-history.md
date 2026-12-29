@@ -5946,3 +5946,65 @@ Netflix, David Fincher, The Further Mis-Adventures of Cliff Booth, Corridor Crew
 RECOMMENDED
 
 ---
+
+## 2026-12-29
+
+### Topic
+A real press photo got called AI. The camera roll proved it wasn't.
+
+### Normalized Topic
+Denver Post photographer AAron Ontiveroz's Dec 25, 2026 photo of Broncos receiver Pat Bryant's knee appearing to touch the ground before a game-deciding fumble was called AI-generated on social media; the Post answered with the frame-by-frame sequence from the shoot. The NFL call stood.
+
+### Category
+Photography
+
+### Key Entities
+AAron Ontiveroz, Denver Post, Pat Bryant, Denver Broncos, Buffalo Bills, NFL
+
+### Date of News
+2026-12-25 (photo); 2026-12-26 (AI claims and response); coach comments 2026-12-28
+
+### Status
+RECOMMENDED
+
+---
+
+### Topic
+Insta360 is building its first mirrorless camera
+
+### Normalized Topic
+Insta360's parent Arashi Vision disclosed in a Shanghai Stock Exchange filing dated Dec 29, 2026 that it is developing its first interchangeable-lens mirrorless camera (own quick-release mount, in-body stabilization, matching lenses, entry-level price) plus a new gimbal camera. Budget 105.47M yuan, project completion target July 2028, shareholder approval pending.
+
+### Category
+Camera Gear
+
+### Key Entities
+Insta360, Arashi Vision, Luna Ultra, Shanghai Stock Exchange
+
+### Date of News
+2026-12-29 (filing date; board approval reported as 2026-12-28)
+
+### Status
+RECOMMENDED
+
+---
+
+### Topic
+Someone filmed a vinyl record with an iPhone, and AI turned the video into music
+
+### Normalized Topic
+Developer Matt Beton reconstructed recognizable music from silent iPhone 17 Pro Max close-up video of a spinning record's grooves, with GPT-6.3 Astra doing the alignment and code (demo posted Dec 21, 2026). Different story from the earlier GPT-6.3 Astra launch topics.
+
+### Category
+AI
+
+### Key Entities
+Matt Beton, OpenAI GPT-6.3 Astra, iPhone 17 Pro Max, Blackmagic Camera app, Library of Congress IRENE
+
+### Date of News
+2026-12-21 (demo); PetaPixel coverage 2026-12-28, Fstoppers 2026-12-29
+
+### Status
+RECOMMENDED
+
+---

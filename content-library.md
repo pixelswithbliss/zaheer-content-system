@@ -11775,3 +11775,155 @@ Note: this is a follow-up to the November 23 topic about the AI backlash. The ne
 NOT RECORDED
 
 ---
+
+# 2026-12-29
+
+## TOPIC 1 — A Real Press Photo Got Called AI. The Camera Roll Proved It Wasn't.
+
+### What Happened
+On Christmas Day, the Denver Broncos lost to the Buffalo Bills 24-20 after a fumble in the last minute. Denver Post photographer AAron Ontiveroz had a photo that appears to show the receiver's knee on the ground before the ball came out, which could have changed the call. People online said the photo was AI. The Post's team said it was real and shared the frame-by-frame sequence from the shoot.
+
+### Why It Matters
+Photographers can now be accused of faking a real picture. Keeping your original files and the frames before and after the shot gives you a way to answer.
+
+### Why It Suits Me
+I cover events, where you only get one chance at a moment. Being able to show a client that a shot is real is part of the job.
+
+### Hook
+This photographer got the shot everyone else missed, and people called it AI.
+
+### Talking Points
+- The Netflix broadcast camera was above the play and didn't clearly show the knee. The Post's photo did.
+- A Denver Post columnist answered the AI claims with the frames leading up to the shot.
+- The NFL kept the call and said nothing it saw was "clear and obvious" enough to overturn it.
+
+### My Angle
+We used to keep our raw files for editing. Now they are also our proof. I'd rather keep a messy folder of extra frames than have one perfect photo I can't back up.
+
+### 30–60 Second Script
+This photographer got the shot everyone else missed, and people called it AI.
+
+Christmas Day, Broncos against the Bills. Last minute of the game, Denver fumbles, and they lose.
+
+Then a Denver Post photographer's picture comes out. It looks like the player's knee was already on the ground before he lost the ball. The TV angle didn't really show it.
+
+So what do people online say? "That's AI."
+
+It wasn't. The newspaper's team showed the frames from the camera, one after another, leading right up to that moment.
+
+And that's the lesson for me. If you shoot events, don't delete everything except your best photo. Keep the originals. Keep the frames before and after.
+
+Because now it's not enough to get the shot. You might have to prove you got it.
+
+Has anybody ever called your real photo AI? Tell me in the comments.
+
+### Sources
+- AP report, via Yahoo Sports — https://sports.yahoo.com/nfl/articles/denver-post-photo-fuels-doubt-214335342.html
+- Awful Announcing — https://awfulannouncing.com/nfl/photo-broncos-wr-pat-bryant-knee-down-contact-ai-bills.html
+- Fstoppers, Dec 27, 2026 — https://fstoppers.com/news/viral-broncos-fumble-photo-isnt-ai-906231
+- Bleacher Report (coach's reaction), Dec 28, 2026 — https://bleacherreport.com/articles/25549966-broncos-sean-payton-reacts-photo-pat-bryant-appearing-be-down-fumble-vs-bills
+
+Note: say the knee "looks like" it was down. CBS Sports found the photo very convincing but not 100% certain, and the NFL did not change the call. Don't say the refs were proven wrong. The photo belongs to the Denver Post, so don't put it in your video without permission; describe it instead.
+
+### Status
+NOT RECORDED
+
+---
+
+## TOPIC 2 — Insta360 Is Building Its First Mirrorless Camera
+
+### What Happened
+Insta360's parent company told the Shanghai Stock Exchange it is developing its first mirrorless camera with interchangeable lenses. The filing is dated today, December 29. It describes a very light body, Insta360's own quick-release lens mount, built-in stabilization, AI features and matching lenses, at an entry-level price. Shareholders still have to approve the spending, and the project is due to finish in July 2028.
+
+### Why It Matters
+Insta360 is known for action and 360 cameras. Its filing says today's beginner cameras are often too big, too complicated and too expensive. If it delivers, beginners could get another option, but a brand-new lens mount is also a risk for buyers.
+
+### Why It Suits Me
+I make photo and video tips, and many people watching are choosing a first camera. Canada is also named as one of the target markets.
+
+### Hook
+Insta360 is making a real camera with swappable lenses, and it's aimed at beginners.
+
+### Talking Points
+- The company confirmed it in an official filing, so the project itself is not a rumour.
+- It plans its own lens mount. The filing doesn't say whether lenses from other brands will fit.
+- The project's target finish is July 2028. No price, sensor size or release date is given.
+
+### My Angle
+I like that someone is thinking about beginners. But when you buy a camera, you're also buying into its lenses. I wouldn't wait for this one. If you want to start, start with what you can get now.
+
+### 30–60 Second Script
+Insta360 is making a real camera with swappable lenses, and it's aimed at beginners.
+
+Yes, the action camera company. They just confirmed it in an official filing in China. It's their first mirrorless camera, with a light body, stabilization built in, and their own lens mount.
+
+And they said something I agree with. A lot of beginner cameras are too big, too complicated, and too expensive.
+
+But here's what I'd be careful about. Their own lens mount. When you buy a camera, you're not only buying the body. You're buying into the lenses. And we don't know yet if lenses from other brands will fit.
+
+Also, the project isn't supposed to be finished until July 2028.
+
+So if you're waiting for the perfect first camera, don't. Use your phone, or buy something used, and start learning now.
+
+Would you trust Insta360 for your first real camera?
+
+### Sources
+- Arashi Vision (Insta360) official filing, Shanghai Stock Exchange, Dec 29, 2026, in Chinese — https://static.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-12-29/688775_20261229_25NW.pdf
+- Fstoppers, Dec 28, 2026 — https://fstoppers.com/gear/insta360-developing-entry-level-mirrorless-camera-its-own-lens-mount-906269
+- Photo Rumors, Dec 28, 2026 — https://photorumors.com/2026/12/28/insta360-confirms-its-first-interchangeable-lens-mirrorless-camera-in-a-new-investor-filing/
+
+Note: the main facts were checked in the Chinese filing itself. July 2028 is the project's completion target, not a launch date. Prices, a "Z ONE" name and a Four Thirds sensor are only rumours, so leave them out. The CEO had already said in an August interview that mirrorless cameras were in development, so the new part is the official filing and its details.
+
+### Status
+NOT RECORDED
+
+---
+
+## TOPIC 3 — Someone Filmed a Vinyl Record With an iPhone, and AI Turned the Video Into Music
+
+### What Happened
+Developer Matt Beton filmed the grooves of a spinning Bruno Mars record with an iPhone 17 Pro Max, with no needle or microphone. Beton used OpenAI's GPT-6.3 Astra to help turn the footage into recognizable music. The demo was posted on December 21, and photography sites picked it up on December 28 and 29.
+
+### Why It Matters
+It shows how much information a sharp, well-lit video can hold. It worked because of basics that creators already use: strong light, a fast shutter and low ISO.
+
+### Why It Suits Me
+It mixes the two things I talk about, camera settings and learning AI.
+
+### Hook
+Somebody played a vinyl record without a needle. They just filmed it with an iPhone.
+
+### Talking Points
+- The settings were 4K at 60 frames per second, 1/8000 shutter and ISO 100, with a bright LED light close by.
+- The AI helped line up the grooves and wrote code to turn the picture into sound.
+- It isn't perfect. Only about 50 grooves were sharp enough, and PetaPixel says it falls well short of a normal turntable.
+
+### My Angle
+Everyone will talk about the AI. I'd talk about the footage. If the video had been dark and blurry, there would have been much less for the AI to work with. Good light still comes first.
+
+### 30–60 Second Script
+Somebody played a vinyl record without a needle. They just filmed it with an iPhone.
+
+A developer named Matt Beton put an iPhone really close to a spinning Bruno Mars record and filmed the grooves. No needle, no microphone. Then AI helped turn that video back into music.
+
+It doesn't sound as good as a record player. But you can recognize it. From a video!
+
+Now, everybody's talking about the AI part. But look at the camera settings. A bright LED light. ISO 100. And a shutter speed of one over eight thousand, to freeze the movement.
+
+That's photography. That's the same stuff we use to get a sharp picture of anything that moves.
+
+The AI needed good footage to work with. So before you ask AI to fix your video, fix your light.
+
+What's the first thing you'd fix in your videos, the light or the camera?
+
+### Sources
+- Matt Beton's own write-up — https://mattbeton.com/blog/vinyl-reconstruction.html
+- Fstoppers, Dec 29, 2026 — https://fstoppers.com/mobile/developer-plays-vinyl-record-using-only-iphone-video-906289
+- PetaPixel, Dec 28, 2026 — https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/
+
+Note: the demo is about a week old, so don't say "today". The results are the developer's own; no independent test was found. The PetaPixel article would not open in this run, so its comment on sound quality comes from a search summary. Don't play the Bruno Mars audio in your video, because it could trigger a copyright claim.
+
+### Status
+NOT RECORDED
+
+---
