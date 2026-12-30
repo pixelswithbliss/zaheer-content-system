@@ -11927,3 +11927,162 @@ Note: the demo is about a week old, so don't say "today". The results are the de
 NOT RECORDED
 
 ---
+
+# 2026-12-30
+
+## TOPIC 1 — New Flight Battery Limits Start January 1: 18 Spares, 2 Power Banks
+
+### What Happened
+The airline industry's rulebook for batteries changes on January 1, 2027. The standard limit for spare batteries drops from 20 to 18 per person, though an airline can approve more. You can bring two power banks at most, and power banks over 100 watt-hours are not allowed at all. The two power bank limit isn't brand new: it has applied since March 2026.
+
+### Why It Matters
+Camera, drone, flash and mic batteries add up fast. If you fly to a shoot, you need to count them and check the rating on your power bank before you get to the airport.
+
+### Why It Suits Me
+I shoot photo and video, so I know how many batteries end up in one bag. This is a practical warning other shooters can use right away.
+
+### Hook
+If you fly with camera gear, count your batteries, because the limit changes on January 1st.
+
+### Talking Points
+- Spare batteries go from 20 to 18 per person. The airline can approve more if you ask.
+- Two power banks maximum, and the airline can't approve a third.
+- Any power bank over 100 watt-hours stays home. The rating should be printed on it.
+
+### My Angle
+Most people won't hit 18 with camera batteries alone. It's the drone, the flash, the mics and the lights that push you over. I'd worry more about the big power bank, because that's the one you could actually lose at the airport.
+
+### 30–60 Second Script
+If you fly with camera gear, count your batteries, because the limit changes on January 1st.
+
+The airline industry's battery rules are getting updated. The standard limit for spare batteries goes from 20 down to 18 per person.
+
+Now, 18 sounds like a lot. But think about it. Camera batteries, drone batteries, flash, mics, lights. It adds up fast.
+
+Second thing, power banks. Two per person, that's the max. And the airline can't make an exception for a third one.
+
+And here's the one I'd check today. If your power bank is over 100 watt-hours, you can't bring it. Look for the "Wh" number printed on it.
+
+Keep your spares in your carry-on, not your checked bag. And cover the contacts so nothing touches them.
+
+If you need more than 18, ask your airline before the day you fly. And check their website anyway, because some airlines are stricter.
+
+So be honest, how many batteries are in your bag right now?
+
+### Sources
+- IATA, significant changes in the 68th edition of the Dangerous Goods Regulations (official) — https://www.iata.org/contentassets/852fbcbda9c540b893adee66e9ad81ad/dgr-68-en-significant-changes.pdf
+- Fstoppers, Dec 29, 2026 — https://fstoppers.com/gear/new-airline-industry-rules-cap-spare-batteries-18-jan-1-906310
+- Euronews, Dec 30, 2026 — https://www.euronews.com/2026/12/30/new-power-bank-rules-for-flights-in-2027-what-travellers-need-to-know
+- FAA PackSafe, lithium batteries (cited by Fstoppers for US carry-on rules) — https://www.faa.gov/hazmat/packsafe/lithium-batteries
+
+Note: call these "airline industry rules", not a law. Airlines and countries can differ, and the FAA's own US guidance sets no count for most spare batteries. Air Canada's current policy could not be confirmed from its own website during this run, so don't name it. Don't say the two power bank limit is new.
+
+### Status
+NOT RECORDED
+
+---
+
+## TOPIC 2 — The New York Times Just Published an Obituary for Photography
+
+### What Happened
+On December 28, New York Times critic Jason Farago published an essay called "Photography: An Obituary". He says photography lived from 1827 to 2027. He isn't saying photographers are finished. He says AI images have made people stop trusting that a photo shows something real.
+
+### Why It Matters
+If people doubt every picture, that affects anyone who sells real moments: weddings, events, news. It also raises the question of what clients are really paying us for.
+
+### Why It Suits Me
+Pixel With Bliss covers real events with real people. That is exactly the kind of photography this debate is about, and I also use AI tools, so I can speak to both sides.
+
+### Hook
+The New York Times just wrote an obituary for photography, and I'm a photographer, so let's talk about it.
+
+### Talking Points
+- The essay says photography as art will be fine. What's dying is the trust that a photo shows something real.
+- It also points at phones, because their cameras already use AI to fill in detail.
+- People at an event know what happened, because they were there. A generated image can't replace that.
+
+### My Angle
+I think he's right about strangers' photos online and wrong about the photos people care about most. Nobody wants an AI version of their own wedding. When trust drops, a real person who was really in the room is worth more.
+
+### 30–60 Second Script
+The New York Times just wrote an obituary for photography, and I'm a photographer, so let's talk about it.
+
+It's an essay by one of their critics. He says photography lived from 1827 to 2027. Basically, two hundred years, and we're done.
+
+But here's what he actually means. He's not saying photographers will disappear. He even says photography as art will be fine.
+
+He's saying the trust is dying. We used to see a photo and think, okay, that happened. Now we see a photo and think, is that AI?
+
+And honestly? For random pictures online, I think he has a point.
+
+But think about your wedding. Your kid's birthday. Your company's big night. You don't want a picture that looks like it happened. You want the picture of when it happened.
+
+AI can make a beautiful image. But it wasn't in the room.
+
+So I don't think photography is dead. I think being there just became the most valuable part of the job.
+
+What do you think? Is he right, or is he being dramatic?
+
+### Sources
+- The New York Times, Jason Farago, Dec 28, 2026 (original essay, may need a subscription) — https://www.nytimes.com/2026/12/28/arts/design/death-of-photograph-ai-images.html
+- Fstoppers, Dec 29, 2026 — https://fstoppers.com/news/new-york-times-just-published-obituary-photography-906306
+- PetaPixel, Dec 29, 2026 — https://petapixel.com/2026/12/29/the-new-york-times-wrote-an-obituary-for-photography-but-is-all-really-lost/
+
+Note: the original essay could not be opened during this run. The summary of its argument comes from Fstoppers' detailed write-up; PetaPixel's feed only confirmed that the piece exists and when it ran. Read the essay before recording if you can. Say "one of their critics", because this is one writer's opinion, not the paper's official position.
+
+### Status
+NOT RECORDED
+
+---
+
+## TOPIC 3 — Google Is Killing the AI Camera Coach on Its Pixel Phones
+
+### What Happened
+Google is emailing Pixel 10 and Pixel 11 owners to say that Camera Coach will be removed on January 31, 2027. The feature used Gemini AI to look at your scene and suggest framing, lighting and angles. It launched with the Pixel 10 in 2025. Google told reporters it "saw limited use".
+
+### Why It Matters
+It suggests that people may not want AI to stop them and give them a lesson while they're taking a photo. For photographers, it's a good reason to talk about how you really learn to see a shot.
+
+### Why It Suits Me
+I share photo and video tips and I'm learning AI at the same time, so I can talk about where AI helps and where practice still matters.
+
+### Hook
+Google built an AI to teach you photography, and now they're deleting it.
+
+### Talking Points
+- Camera Coach looked at your scene and told you how to frame it, light it and zoom.
+- Google says it had limited use, and it goes away on January 31.
+- You can practise the same thing for free: move your feet, look at the light, clean up the background.
+
+### My Angle
+I don't think the idea was bad. But when something is happening in front of you, you don't stop to read instructions. You build your eye before the moment, not during it.
+
+### 30–60 Second Script
+Google built an AI to teach you photography, and now they're deleting it.
+
+It's called Camera Coach, and it's on the Pixel 10 and Pixel 11. You point your phone at something, and the AI tells you how to take a better shot. Move here, change the angle, fix the framing.
+
+Sounds great, right? But Google says not many people used it. So on January 31st, it's gone.
+
+And I kind of get it. When something good is happening in front of you, you don't want to stop and read instructions. By the time you're done, the moment is over.
+
+So here's my version of a camera coach. Three things.
+
+One, move your feet before you zoom. Two, find where the light is coming from. Three, check what's behind the person.
+
+Do that every time, and after a while you won't even think about it.
+
+AI can give you a tip. But your eye comes from practice.
+
+Would you use an AI coach while you're shooting? Yes or no?
+
+### Sources
+- 9to5Google, Dec 29, 2026 (Google's statement) — https://9to5google.com/2026/12/29/pixel-10-11-camera-coach/
+- The Verge, Dec 30, 2026 (full text of Google's email) — https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature
+
+Note: Google only said "limited use". The reason people didn't use it is your opinion, so keep it as "I think" or "I get it".
+
+### Status
+NOT RECORDED
+
+---

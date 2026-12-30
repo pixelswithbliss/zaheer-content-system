@@ -6008,3 +6008,65 @@ Matt Beton, OpenAI GPT-6.3 Astra, iPhone 17 Pro Max, Blackmagic Camera app, Libr
 RECOMMENDED
 
 ---
+
+## 2026-12-30
+
+### Topic
+New flight battery limits start January 1: 18 spares, 2 power banks
+
+### Normalized Topic
+IATA Dangerous Goods Regulations 68th edition, effective Jan 1, 2027: standard passenger allowance for spare batteries drops from 20 to 18 (airline can approve more), max 2 power banks (no exceptions; limit already applied since March 2026 via ICAO), and power banks over 100 Wh are forbidden. Angle: camera, drone, flash and mic batteries for travelling photographers.
+
+### Category
+Photography
+
+### Key Entities
+IATA, ICAO, FAA, airlines, camera batteries, power banks
+
+### Date of News
+2027-01-01 (effective date); Fstoppers coverage 2026-12-29, Euronews 2026-12-30
+
+### Status
+RECOMMENDED
+
+---
+
+### Topic
+The New York Times just published an obituary for photography
+
+### Normalized Topic
+Jason Farago's New York Times essay "Photography: An Obituary" (Dec 28, 2026) argues AI images have ended photography's role as a trusted record (1827-2027), while photography as an art form will be fine. Opinion/debate topic, separate from the NYT Photoshop 2027 ban and its reversal.
+
+### Category
+Photography
+
+### Key Entities
+The New York Times, Jason Farago, AI-generated images, Nicéphore Niépce
+
+### Date of News
+2026-12-28 (essay); Fstoppers and PetaPixel coverage 2026-12-29
+
+### Status
+RECOMMENDED
+
+---
+
+### Topic
+Google is killing the AI camera coach on its Pixel phones
+
+### Normalized Topic
+Google is removing Camera Coach, the Gemini-powered feature that suggests framing, lighting and angles, from the Pixel 10 and Pixel 11 camera app on Jan 31, 2027, citing "limited use". It launched with the Pixel 10 in 2025.
+
+### Category
+AI
+
+### Key Entities
+Google, Pixel 10, Pixel 11, Camera Coach, Gemini
+
+### Date of News
+2026-12-29 (email to Pixel owners); removal 2027-01-31
+
+### Status
+RECOMMENDED
+
+---
