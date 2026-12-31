@@ -6070,3 +6070,65 @@ Google, Pixel 10, Pixel 11, Camera Coach, Gemini
 RECOMMENDED
 
 ---
+
+## 2026-12-31
+
+### Topic
+Starting tomorrow, big apps have to tell people if a photo came from a camera or AI
+
+### Normalized Topic
+California AI Transparency Act platform rules (AB 853, rewritten by AB 2713; Section 22757.3.1) take effect Jan 1, 2027: social, file-sharing, messaging and search platforms with over 2M monthly users must detect provenance data, show whether it says camera or generative AI, and not knowingly strip it where technically feasible. Camera makers follow Jan 1, 2028. Separate from Meta's own Dec 2 AI-label policy. A platform's visible rollout, a lawsuit or enforcement would be a new development.
+
+### Category
+Social Media
+
+### Key Entities
+California, AB 853, AB 2713, Buffy Wicks, C2PA / Content Credentials, YouTube, LinkedIn, camera manufacturers
+
+### Date of News
+2027-01-01 (effective date); AB 2713 signed 2026-09-30; Fstoppers coverage 2026-12-30
+
+### Status
+RECOMMENDED
+
+---
+
+### Topic
+Police were called on The Wire cast's photo shoot, and there's a lesson for every photographer
+
+### Normalized Topic
+A Nov 3, 2026 Harlem brownstone shoot with four actors from "The Wire" (photographer Anthony Prince Leslie) was interrupted when a neighbour said police had been notified. A tenant had given permission; the condo's lawyer says the tenant could not. NYPD let the shoot continue across the street. The video, posted Dec 26, went viral. Angle: location permission and backup spots. Separate from the UMass tripod-mistaken-for-rifle topic.
+
+### Category
+Photography
+
+### Key Entities
+The Wire, Anthony Prince Leslie, Julito McCullum, Tristan Mack Wilds, Maestro Harrell, Jermaine Crawford, NYPD, Harlem
+
+### Date of News
+2026-12-26 (video posted); 2026-12-28 to 2026-12-30 (statements and coverage); incident 2026-11-03
+
+### Status
+RECOMMENDED
+
+---
+
+### Topic
+People are competing over the worst photo their boyfriend ever took
+
+### Normalized Topic
+Viral trend (late December 2026) of women sharing the worst photos their boyfriends took of them, reportedly started on the South Korean forum theqoo.net and spread through Threads, Instagram and X. Light topic: simple phone photo tips and why real, imperfect photos are appealing.
+
+### Category
+Photography
+
+### Key Entities
+theqoo.net, Threads, Instagram, South Korea
+
+### Date of News
+2026-12-30 (PetaPixel coverage; exact date of the original forum post not confirmed)
+
+### Status
+RECOMMENDED
+
+---

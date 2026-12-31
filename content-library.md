@@ -12086,3 +12086,159 @@ Note: Google only said "limited use". The reason people didn't use it is your op
 NOT RECORDED
 
 ---
+
+# 2026-12-31
+
+## TOPIC 1 — Starting Tomorrow, Big Apps Have to Tell People If a Photo Came From a Camera or AI
+
+### What Happened
+A California law takes effect for big platforms on January 1, 2027. Social media, file-sharing, messaging and search platforms with more than 2 million monthly users must check photos and videos for hidden origin data. If that data says the file came from a camera, or was made or substantially altered with generative AI, the platform has to show it. They also can't knowingly strip that data out where it's technically feasible to keep it. Camera makers get their own rules in 2028.
+
+### Why It Matters
+Real photographers may finally get some credit for real photos. But it only works if the origin data is in the file. Many cameras and phones don't add it, and editing or exporting can break it. So no label does not mean a photo is fake.
+
+### Why It Suits Me
+I shoot real events and I'm learning AI tools too, so I can explain both sides without scaring people.
+
+### Hook
+Starting January 1st, big apps have to tell you if a photo came from a camera or from AI.
+
+### Talking Points
+- It's a California law, and it covers platforms with more than 2 million monthly users.
+- They have to read the hidden data in a file and show whether it says camera or AI.
+- If a photo has no data, there may be nothing to show. That doesn't make it fake.
+
+### My Angle
+I like this law, but a label is only as good as the data behind it. I'd still build trust the old way: behind-the-scenes clips, original files, and actually being there.
+
+### 30–60 Second Script
+Starting January 1st, big apps have to tell you if a photo came from a camera or from AI.
+
+It's a new rule in California. If a platform has more than two million monthly users, it has to check photos and videos for hidden data. That data can say, this came from a camera, or, this was made with AI. And if it's there, the app has to show you.
+
+As a photographer, I like that. I show up, I shoot the real moment, and I want people to know it's real.
+
+But here's the catch. A lot of photos don't have that data at all. Your camera might not add it, and editing can break it. So if you don't see a label, that doesn't mean the photo is fake.
+
+And it's a California law, so I don't know yet what we'll see here in Canada.
+
+So my advice is simple. Keep your original files. Film some behind the scenes. Show people you were there.
+
+Would you trust a photo more if it said "captured with a camera"?
+
+### Sources
+- Fstoppers, Dec 30, 2026 (detailed breakdown of the law) — https://fstoppers.com/legal/california-law-makes-big-platforms-show-if-photos-metadata-says-camera-or-ai-906345
+- California Legislature, AB 2713 — https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2713
+- California Legislature, AB 853 — https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB853
+- YouTube Help, "Captured with a camera" disclosure (how origin data works and how edits break it) — https://support.google.com/youtube/answer/15446725?hl=en
+
+Note: the California Legislature pages blocked automated access, so the bill text was not read directly. The details come from Fstoppers' breakdown, and search summaries of other write-ups matched on the date, the 2 million threshold and the main duties. No statement was found on how Instagram, TikTok or Facebook will show this, so don't say what the label will look like. If you record after January 1, change "Starting" to "As of".
+
+### Status
+NOT RECORDED
+
+---
+
+## TOPIC 2 — Police Were Called on The Wire Cast's Photo Shoot, and There's a Lesson for Every Photographer
+
+### What Happened
+Four actors from the HBO show "The Wire" were doing a 20-year reunion shoot on the steps of a Harlem brownstone on November 3. A neighbour told them the police had been notified. The crew says a tenant who had lived there for 20 years gave them permission, but the condo's lawyer says that tenant had no authority to do that. Police let them continue across the street. One of the actors posted the video on December 26 and it went viral.
+
+### Why It Matters
+"Someone said it was okay" may not be enough when you shoot on private property. The photographer had backup locations ready, so the crew moved within about 10 minutes and finished the job.
+
+### Why It Suits Me
+I cover events and shoot on location. I also work in security, so I understand both the photographer and the person guarding the door.
+
+### Hook
+A photographer had permission to shoot here, and someone still called the police.
+
+### Talking Points
+- A tenant said yes, but the building's lawyer says the tenant couldn't give that permission.
+- The photographer had backup spots, moved in about 10 minutes and got the shots.
+- Before a shoot, ask who is really in charge of the space, and get the yes in writing.
+
+### My Angle
+I work security, so I've seen the other side of the door. People get nervous when they don't know what's going on. That doesn't make it right to treat people like a threat. But a written yes and a plan B protect you and your client.
+
+### 30–60 Second Script
+A photographer had permission to shoot here, and someone still called the police.
+
+It was a reunion shoot with four actors from The Wire, on the steps of a building in Harlem. The crew says a tenant who lived there for twenty years told them, go ahead.
+
+Then a neighbour comes out and says the police have been notified. And the building's lawyer now says that tenant wasn't allowed to give permission.
+
+The actors are four Black men, and one of them said they were treated like a problem before anyone just asked. That part matters.
+
+But as a photographer, look at what saved the shoot. He had backup locations. They moved in about ten minutes and still got the photos.
+
+So before your next shoot, do three things. One, find out who's actually in charge of the space. Two, get the yes in writing, even a text or an email. Three, have a second spot ready.
+
+I work security too, so trust me, that message on your phone can save your whole day.
+
+Have you ever been told to stop shooting? Tell me what happened.
+
+### Sources
+- Variety, Dec 28, 2026 (statements from the actors and photographer) — https://variety.com/2026/tv/news/the-wire-cast-white-woman-calls-cops-photoshoot-1236985169/
+- CBC News — https://www.cbc.ca/news/entertainment/the-wire-photo-shoot-police-called-9.7476383
+- Fstoppers, Dec 30, 2026 (includes the condo lawyer's side) — https://fstoppers.com/legal/neighbor-called-police-wire-casts-reunion-photo-shoot-harlem-906347
+- People (interview with the condo's lawyer) — https://people.com/harlem-condo-lawyer-defends-board-members-police-the-wire-photoshoot-exclusive-12428119
+
+Note: the shoot was on November 3; the video and the news are from late December, so don't say it happened this week. The People page could not be opened, so the lawyer's side comes from Fstoppers' summary of it. Don't name or insult the neighbour. This is general advice, not legal advice. Only keep the security lines if you're comfortable mentioning your job.
+
+### Status
+NOT RECORDED
+
+---
+
+## TOPIC 3 — People Are Competing Over the Worst Photo Their Boyfriend Ever Took
+
+### What Happened
+Women are sharing the worst photos their boyfriends have ever taken of them, and it's going viral as an unofficial contest. The photos reportedly started on a South Korean forum called theqoo.net, then spread on Threads, Instagram and X. One shows a woman whose head is completely blocked by an ostrich. Another is so bright you can barely see the person.
+
+### Why It Matters
+It's funny, everyone relates to it, and it lets you teach basic photo tips without sounding like a teacher. It also shows that people enjoy photos that feel real, not perfect.
+
+### Why It Suits Me
+I'm a photographer who shares simple tips. This is an easy, light video that doesn't need any gear talk.
+
+### Hook
+Women are competing over the worst photo their boyfriend ever took, and one of them has an ostrich for a head.
+
+### Talking Points
+- The trend reportedly began on a Korean forum and spread around the world.
+- Most bad photos come from three things: the background, the light and only taking one shot.
+- People love these photos because they're real.
+
+### My Angle
+Learn the three fixes, but don't delete the bad ones. In ten years, the ostrich photo is the one you'll laugh at.
+
+### 30–60 Second Script
+Women are competing over the worst photo their boyfriend ever took, and one of them has an ostrich for a head.
+
+I'm serious. The ostrich walked right in front of her, and he still took the picture.
+
+These photos reportedly started on a Korean forum, and now they're everywhere.
+
+So fellas, let me save your relationship. Three things.
+
+One, before you press the button, look behind her and in front of her. Poles, people, ostriches.
+
+Two, check her face. If it's too bright, tap on it and bring the brightness down.
+
+Three, never take just one. Take ten. She'll like one of them. Maybe.
+
+But honestly? Don't delete the bad ones. Everything online looks so perfect now. In ten years, the ostrich photo is the one you'll both be laughing at.
+
+Send this to the person who takes your photos. And no, I'm not sorry.
+
+### Sources
+- PetaPixel, Dec 30, 2026 — https://petapixel.com/2026/12/30/women-in-south-korea-compete-to-share-the-worst-photos-their-boyfriends-ever-took/
+- Example post linked by PetaPixel (Instagram, @outdots) — https://www.instagram.com/p/DhhSMyAiElW/
+
+Note: PetaPixel is the only established outlet found covering this, and the original forum post is region locked, so keep the word "reportedly" for where it started. "The ostrich walked right in front of her" is a joke about how the photo looks, not a reported fact. Describe the photos instead of showing them, because they belong to other people.
+
+### Status
+NOT RECORDED
+
+---
