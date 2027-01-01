@@ -6132,3 +6132,65 @@ theqoo.net, Threads, Instagram, South Korea
 RECOMMENDED
 
 ---
+
+## 2027-01-01
+
+### Topic
+A Photoshop expert gave AI full control of Photoshop, and it lost to a 30-second fix
+
+### Normalized Topic
+Unmesh Dinda (PiXimperfect) published "Did I Waste 20 Years Learning Photoshop?", testing Claude Code controlling Photoshop on four edits: composite, colour grade, skin tone fix, magazine retouch. AI was slow and needed fixing, but it returned editable layers. Separate from the Adobe MAX 2026 announcement that Photoshop opened to outside AI agents. This is a hands-on test, not a product launch.
+
+### Category
+AI
+
+### Key Entities
+PiXimperfect, Unmesh Dinda, Claude Code, Adobe Photoshop, Fstoppers
+
+### Date of News
+2027-01-01 (Fstoppers coverage); video posted around 2026-12-31 (exact upload date not confirmed)
+
+### Status
+RECOMMENDED
+
+---
+
+### Topic
+Dracula and a famous Dalí painting just became free to use in the US, but Canada has a catch
+
+### Normalized Topic
+Public Domain Day 2027: works published in 1931 (Dracula and Frankenstein films, City Lights, Dalí's The Persistence of Memory) and 1926 sound recordings entered the US public domain on Jan 1, 2027. Canada extended its general term to life plus 70 on Dec 30, 2022, so no more works under that general term enter its public domain until Jan 1, 2043. Angle: what creators can and can't reuse.
+
+### Category
+Creator Business
+
+### Key Entities
+Duke Center for the Study of the Public Domain, Dracula, Frankenstein, Charlie Chaplin, Salvador Dalí, Louis Armstrong, Canada Copyright Act
+
+### Date of News
+2027-01-01
+
+### Status
+RECOMMENDED
+
+---
+
+### Topic
+This robot wants to be your cameraman
+
+### Normalized Topic
+EMEET announced PIXY Cameraman, a mobile AI camera robot with an omnidirectional moving base, robotic arm and gimbal that the company says plans shots, moves the camera and organizes footage. Debuts at CES 2027 (Jan 6-9). No price, release date or independent tests yet. Pricing, release or hands-on reviews would be a new development.
+
+### Category
+Camera Gear
+
+### Key Entities
+EMEET, PIXY Cameraman, CES 2027
+
+### Date of News
+2026-12-29 (announcement); CES debut 2027-01-06
+
+### Status
+RECOMMENDED
+
+---

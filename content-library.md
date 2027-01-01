@@ -12242,3 +12242,158 @@ Note: PetaPixel is the only established outlet found covering this, and the orig
 NOT RECORDED
 
 ---
+
+# 2027-01-01
+
+## TOPIC 1 — A Photoshop Expert Gave AI Full Control of Photoshop, and It Lost to a 30-Second Fix
+
+### What Happened
+Unmesh Dinda, who runs the big Photoshop channel PiXimperfect, let Claude Code control his Photoshop and gave it four real editing jobs. Blending a person into a new background took more than half an hour, and the result was better than you might expect, but he still had to fix it. On a skin tone fix, the AI spent about 15 minutes and still left the teeth and eyes untouched. He did that job himself in about 30 seconds.
+
+### Why It Matters
+AI can now work inside Photoshop with real layers you can turn on and off. But someone still has to look at the result and know what's wrong with it.
+
+### Why It Suits Me
+I edit my own photos and videos, and I'm learning AI automation. This is exactly where those two things meet.
+
+### Hook
+A Photoshop expert gave AI full control of his Photoshop, and it lost to a 30-second fix.
+
+### Talking Points
+- The AI did some things well: it studied the light and colour and built real, editable layers.
+- It was slow, and on one portrait it changed things he never asked it to touch.
+- You still need a trained eye to spot the mistakes.
+
+### My Angle
+I'm learning AI, and I like it. But I'd give it the boring jobs, not the final look. If you can't tell what's wrong with an edit, AI won't save you.
+
+### 30–60 Second Script
+A Photoshop expert gave AI full control of his Photoshop, and it lost to a 30-second fix.
+
+His name is Unmesh, from the channel PiXimperfect. He's been doing this for about twenty years. So he gave Claude four real editing jobs and let it work.
+
+First job, put a guy into a new background and make it look real. It took more than half an hour. And honestly, it was better than you'd expect. But he still had to fix it.
+
+Then he asked it to fix some skin tones. The AI worked on it for about fifteen minutes, and it still missed the teeth and the eyes. He did it himself in about thirty seconds.
+
+Now, I'm learning AI myself. I like it. And this is one test, so it can get better.
+
+But here's what I took from it. The AI could move the sliders. He was the one who could see what was wrong.
+
+So don't stop learning to edit. Learn the eye first, then let AI do the boring parts.
+
+Would you let AI edit your photos from start to finish?
+
+### Sources
+- Fstoppers, Jan 1, 2027 — https://fstoppers.com/education/claude-code-vs-photoshop-expert-four-real-edits-906337
+- PiXimperfect on YouTube, "Did I Waste 20 Years Learning Photoshop?" — https://www.youtube.com/watch?v=w3AZ0tT4MJk
+
+Note: the video itself could not be played during research, so the details come from Fstoppers' write-up. Watch it before you record. The exact upload date was not confirmed (search results showed about a day old), so don't say "today". "About twenty years" comes from the video title. This briefing is written with Claude, the same AI that was tested, so judge the result for yourself.
+
+### Status
+NOT RECORDED
+
+---
+
+## TOPIC 2 — Dracula and a Famous Dalí Painting Just Became Free to Use in the US, but Canada Has a Catch
+
+### What Happened
+On January 1, 2027, works published in 1931 entered the public domain in the United States. That includes the original Dracula and Frankenstein movies, Charlie Chaplin's City Lights and Salvador Dalí's painting of the melting clocks. Sound recordings from 1926 are free there too. Canada is different: it made copyright longer at the end of 2022, so no more works under its general rule become public domain until 2043.
+
+### Why It Matters
+Creators always need footage, art and music. Public domain work can be used without paying or asking, but the rules change by country, and a newer version of an old song can still be protected.
+
+### Why It Suits Me
+I'm a creator in Toronto, and most videos about this will only explain the American side.
+
+### Hook
+Dracula just became free to use in your videos, but if you live in Canada, wait.
+
+### Talking Points
+- In the US, 1931 movies, books and art are now free to use, plus 1926 recordings.
+- The song and the recording are two different things. "As Time Goes By" is free as a written song in the US, but famous recordings of it can still be protected.
+- Canada's general rule is the creator's life plus 70 years, with nothing new under that rule until 2043.
+
+### My Angle
+Free in America doesn't mean free everywhere. As a photographer I want my own work respected, so I check before I use someone else's.
+
+### 30–60 Second Script
+Dracula just became free to use in your videos, but if you live in Canada, wait.
+
+Every January 1st, old works lose their copyright in the US. This year it's stuff from 1931. The original Dracula movie. Frankenstein. Charlie Chaplin's City Lights. Even that Dalí painting with the melting clocks.
+
+In the US, you can use them, cut them up, and make something new. No permission needed.
+
+But here's what a lot of people will miss. Canada has different rules. A few years ago we made copyright longer. So under our general rule, nothing new becomes free here until 2043.
+
+Yeah. 2043.
+
+And be careful with music. A song can be free, but the recording you found on YouTube might not be.
+
+So before you use something old, check three things. What year it came out. Which version it is. And which country you're in.
+
+I'm a photographer. I don't want people taking my work, so I check before I take theirs.
+
+What old movie would you remix if you could?
+
+### Sources
+- Duke Law, Center for the Study of the Public Domain — https://cspd.law.duke.edu/publicdomainday/2027
+- CBS News, Jan 1, 2027 — https://www.cbsnews.com/news/notable-works-public-domain-list-2027/
+- Canadian Association of Research Libraries (Canada's life plus 70 rule and 2043) — https://www.carl-abrc.ca/influencing-policy/copyright/faq-term-extension-for-authored-works/
+
+Note: this is general information, not legal advice. Don't say Dracula or Frankenstein is definitely protected in Canada; older films follow their own details and that was not confirmed. Canada also has exceptions, such as some government works, so keep the words "general rule". Use only the original 1931 versions, because later versions can have new protected parts.
+
+### Status
+NOT RECORDED
+
+---
+
+## TOPIC 3 — This Robot Wants to Be Your Cameraman
+
+### What Happened
+On December 29, a company called EMEET announced PIXY Cameraman, an AI camera robot. It has a moving base, a robotic arm and a gimbal, so it can change where the camera is, not just turn to follow you. EMEET says it can plan shots from a creative brief and help organize the footage. It will be shown at the CES tech show in Las Vegas from January 6 to 9. There is no price or release date yet.
+
+### Why It Matters
+If you film alone, moving shots are the hardest thing to get. A robot like this could help solo creators, and it also raises the question of what people will still pay a camera operator for.
+
+### Why It Suits Me
+I run Pixel With Bliss alone and I film events, so I can talk about what a robot could help with and what it would miss.
+
+### Hook
+This robot wants to take my job as a cameraman.
+
+### Talking Points
+- It moves around the scene. Most tracking cameras stay in one spot and turn.
+- It could be useful for talking videos, products and anyone who films alone.
+- No price, no release date and no independent tests yet, so wait for real reviews.
+
+### My Angle
+I'd use it as a second camera for my own videos. At a wedding or an event, I'm watching people, not following a plan. You have to feel that a moment is coming.
+
+### 30–60 Second Script
+This robot wants to take my job as a cameraman.
+
+It's called PIXY Cameraman. It has a base that moves around, a robot arm, and a camera on a gimbal. So it doesn't just turn and follow you. It actually moves. It can stay close to you, then pull back and show the whole room.
+
+The company says you can tell it what you want, and it plans the shots for you.
+
+Now, I work alone. So if I'm filming myself, would I want that? Yeah, honestly, I would.
+
+But at an event? That's different. When somebody's dad is about to cry, there's no plan for that. You see it in his face, and you move before it happens.
+
+Also, they haven't told us the price or when it's coming out. And nobody independent has tested it yet. It's being shown in Las Vegas next week, so let's see what it really does.
+
+I think robots will get the easy shots. People will still get the moments.
+
+Would you hire a robot to film your wedding?
+
+### Sources
+- EMEET press release via Yahoo Finance, Dec 29, 2026 — https://finance.yahoo.com/technology/ai/articles/emeet-debuts-pixy-cameraman-worlds-133400712.html
+- HWBusters, Dec 31, 2026 — https://hwbusters.com/news/emeet-pixy-cameraman-ai-camera-robot-ces-2027/
+
+Note: everything about what the robot can do comes from the company. HWBusters reports the same release and did not test it. Keep "the company says". The "world's first" claim is EMEET's own, so leave it out. "Next week" is right if you record by January 3; after that, say "January 6 to 9".
+
+### Status
+NOT RECORDED
+
+---
